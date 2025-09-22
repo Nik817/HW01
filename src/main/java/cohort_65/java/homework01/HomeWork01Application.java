@@ -1,5 +1,5 @@
 package cohort_65.java.homework01;
-//37f52fbc0e52a8a3e2b62a79cdfd2730
+
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
