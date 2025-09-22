@@ -6,7 +6,7 @@ import org.springframework.web.client.RestTemplate;
 @Service
 public class CurrencyConversionService {
 
-    private final String fixerApiKey = "37f52fbc0e52a8a3e2b62a79cdfd2730";
+    private final String fixerApiKey = "";
     private final String fixerBaseUrl = "http://data.fixer.io/api/latest";
 
     public double convert(String from, String to, double amount) {
